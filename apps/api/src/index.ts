@@ -1,3 +1,3 @@
-import { createGreeting } from "@neo4j-org-chart/shared";
+import { runApp } from "./app.js";
 
-console.log(createGreeting("organizational chart"));
+await runApp();

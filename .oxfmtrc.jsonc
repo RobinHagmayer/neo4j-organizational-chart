@@ -12,4 +12,18 @@
     "dist/**",
     "node_modules/**",
   ],
+
+  "overrides": [
+    {
+      "files": ["**/*.ts"],
+      "options": {
+        // Prefer wider indentation for TypeScript source than Oxfmt's 2-space default.
+        "tabWidth": 4,
+
+        // Keep semicolons explicit in TypeScript. This is also Oxfmt's documented default,
+        // but we pin it here because the style is intentional for this project.
+        "semi": true,
+      },
+    },
+  ],
 }
