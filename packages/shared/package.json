@@ -1,0 +1,21 @@
+{
+  "name": "@neo4j-org-chart/shared",
+  "version": "0.0.0",
+  "private": true,
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "rm -rf dist ../../node_modules/.cache/tsbuildinfo/packages-shared.tsbuildinfo",
+    "dev": "tsc -b --watch --preserveWatchOutput",
+    "typecheck": "tsc -b --pretty"
+  }
+}

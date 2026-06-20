@@ -1,0 +1,22 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+catalog:
+  "@types/node": 26.0.0
+  "@vitest/coverage-v8": 4.1.9
+  oxlint: 1.70.0
+  oxfmt: 0.55.0
+  tsx: 4.22.4
+  typescript: 7.0.1-rc
+  vitest: 4.1.9
+
+# Keep dependency versions centralized and fail installs if package.json files
+# drift from this catalog where catalog: is used.
+catalogMode: strict
+cleanupUnusedCatalogs: true
+
+# pnpm v11 requires explicit approval for dependency lifecycle scripts.
+# esbuild is a transitive dependency of tsx/vitest and needs its postinstall.
+allowBuilds:
+  esbuild: true

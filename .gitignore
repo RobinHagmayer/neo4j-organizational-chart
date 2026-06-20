@@ -1,0 +1,11 @@
+.repos/
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+
+company-employees-information-dataset/

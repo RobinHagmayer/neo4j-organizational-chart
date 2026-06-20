@@ -1,0 +1,16 @@
+{
+  "name": "@neo4j-org-chart/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "rm -rf dist ../../node_modules/.cache/tsbuildinfo/apps-api.tsbuildinfo",
+    "dev": "tsx watch --include ../../packages/shared/dist src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -b --pretty"
+  },
+  "dependencies": {
+    "@neo4j-org-chart/shared": "workspace:*"
+  }
+}

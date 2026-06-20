@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+
+  // This repo is a Node.js TypeScript monorepo, so Node globals such as
+  // `process`, `Buffer`, and `console` should be treated as intentional.
+  "env": {
+    "node": true,
+  },
+
+  // Keep generated files, vendored reference docs, dependency caches, and local
+  // data out of linting. In particular, `.repos/` contains cloned upstream docs
+  // used as read-only reference material, not source code owned by this project.
+  "ignorePatterns": [
+    ".repos/**",
+    "company-employees-information-dataset/**",
+    "coverage/**",
+    "dist/**",
+    "node_modules/**",
+  ],
+}
