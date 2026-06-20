@@ -1,6 +1,14 @@
 # Neo4j Organizational Chart
 
-A small TypeScript project for learning Neo4j with fake organizational data downloaded from Kaggle.
+A small TypeScript project for learning Neo4j with fake organizational data.
+
+## Dataset
+
+The sample dataset can be downloaded from Kaggle:
+
+https://www.kaggle.com/datasets/wafaaelhusseini/company-employees-information-dataset
+
+The link worked as of 2026-06-20.
 
 ## Requirements
 
